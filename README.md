@@ -1,25 +1,30 @@
-## Assets 
+## ASSETS
 
-- This repository is a personal collection of GIFs and SVGs gathered from various sources across the web for easy access and reference.
-- This repository contains some `SVGs`, `GIFs`, and other stuff that are useful for decorating your repo `Markdown` files.
-
----
-
-### Implementation 
-
-- If you need the SVGs, GIFs then copy the link address and use it using any one these syntax,
-  - `![title_name](link-address)`
-  - `<img width="100%" src="link_address"/>`
-- If you are useing the stickers then just copy the code and paste it.
+> **Curated Visual Archive** — A personal collection of `SVGs`, `GIFs`, and **visual presets** gathered from around the web for quick access and reference.
 
 ---
 
-### Usage 
+### ABOUT
 
-- This repo is under the `Unilicense` License, so feel free to use anything.
+* **Collection:** Houses hand-picked `SVGs`, animated `GIFs`, and ready-made visual presets in one place.
+* **Purpose:** Kept purely as a centralized reference vault for quick browsing and easy access.
 
 ---
 
-> If you like this repo, Give it a Star!
+### DISCLAIMER
+
+* **Ownership:** I do **not** own or claim authorship of any asset in this repository.
+* **Credits:** Every `SVG`, `GIF`, and image was created by its respective author and collected from publicly available sources. All rights and credits belong strictly to the **original creators**.
+
+---
+
+### LICENSE
+
+* This repository's structure and organization are released under **`The Unlicense`**.
+* Individual assets remain the property of their **original creators** and may carry their own respective licenses.
+
+---
+
+> *If you find this collection useful, consider giving it a* **Star**!
 
 ---
