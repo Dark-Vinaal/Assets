@@ -16,7 +16,7 @@
 
 ### Usage 
 
-- This repo is under CC0 1.0 Universal (Creative Commons Zero) License, so feel free to use anything.
+- This repo is under the `Unilicense` License, so feel free to use anything.
 
 ---
 
